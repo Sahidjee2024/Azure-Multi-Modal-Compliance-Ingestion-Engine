@@ -1,0 +1,139 @@
+# =============================================================================
+# Docker Compose for Azure Multi-Modal Compliance Ingestion Engine
+# =============================================================================
+# Local development environment with Redis for Celery job queue
+# Usage: docker-compose up -d
+# =============================================================================
+
+services:
+  # -------------------------------------------------------------------------
+  # Redis - Message broker for Celery
+  # -------------------------------------------------------------------------
+  redis:
+    image: redis:7-alpine
+    container_name: compliance-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    command: redis-server --appendonly yes
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - compliance-network
+
+  # -------------------------------------------------------------------------
+  # FastAPI Application - Main web server
+  # -------------------------------------------------------------------------
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: development
+    container_name: compliance-app
+    ports:
+      - "8000:8000"
+    environment:
+      - APP_ENV=development
+      - LOG_LEVEL=DEBUG
+      - REDIS_URL=redis://redis:6379/0
+    env_file:
+      - .env
+    volumes:
+      - .:/home/appuser
+      - /home/appuser/.cache
+    depends_on:
+      redis:
+        condition: service_healthy
+    command: uvicorn api.server:app --host 0.0.0.0 --port 8000 --reload
+    networks:
+      - compliance-network
+    healthcheck:
+      test: ["CMD", "python", "-c", "import httpx; httpx.get('http://localhost:8000/health', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+  # -------------------------------------------------------------------------
+  # Celery Worker - Background task processor
+  # -------------------------------------------------------------------------
+  worker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: development
+    container_name: compliance-worker
+    environment:
+      - APP_ENV=development
+      - LOG_LEVEL=DEBUG
+      - REDIS_URL=redis://redis:6379/0
+    env_file:
+      - .env
+    volumes:
+      - .:/home/appuser
+      - /home/appuser/.cache
+    depends_on:
+      redis:
+        condition: service_healthy
+    command: celery -A workers.celery_app worker --loglevel=debug --pool=solo
+    networks:
+      - compliance-network
+
+  # -------------------------------------------------------------------------
+  # Celery Beat - Scheduled task scheduler (optional)
+  # -------------------------------------------------------------------------
+  beat:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: development
+    container_name: compliance-beat
+    environment:
+      - APP_ENV=development
+      - LOG_LEVEL=INFO
+      - REDIS_URL=redis://redis:6379/0
+    env_file:
+      - .env
+    volumes:
+      - .:/home/appuser
+    depends_on:
+      redis:
+        condition: service_healthy
+    command: celery -A workers.celery_app beat --loglevel=info
+    networks:
+      - compliance-network
+
+  # -------------------------------------------------------------------------
+  # Streamlit Dashboard - Frontend UI
+  # -------------------------------------------------------------------------
+  streamlit:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: development
+    container_name: compliance-streamlit
+    ports:
+      - "8501:8501"
+    environment:
+      - APP_ENV=development
+      - REDIS_URL=redis://redis:6379/0
+    env_file:
+      - .env
+    volumes:
+      - .:/home/appuser
+    depends_on:
+      - app
+    command: streamlit run streamlit_app/app.py --server.address=0.0.0.0 --server.port=8501
+    networks:
+      - compliance-network
+
+networks:
+  compliance-network:
+    driver: bridge
+
+volumes:
+  redis_data:
