@@ -133,17 +133,21 @@ class AppInsightsService:
             SimpleSpanProcessor(ConsoleSpanExporter())
         )
         trace.set_tracer_provider(self._tracer_provider)
-        
-        # Meter provider with console exporter
-        self._meter_provider = MeterProvider(resource=resource)
-        self._meter_provider.add_metric_reader(
-            PeriodicExportingMetricReader(ConsoleMetricExporter())
+
+        # Meter provider with console exporter (using correct API)
+        from opentelemetry.sdk.metrics import MeterProvider
+        from opentelemetry.sdk.metrics.export import PeriodicExportingMetricReader
+
+        metric_reader = PeriodicExportingMetricReader(ConsoleMetricExporter())
+        self._meter_provider = MeterProvider(
+            resource=resource,
+            metric_readers=[metric_reader],
         )
         metrics.set_meter_provider(self._meter_provider)
-        
+
         # Get meter
         self._meter = metrics.get_meter("compliance-engine")
-        
+
         log.info("app_insights.configured.console")
     
     def track_event(
