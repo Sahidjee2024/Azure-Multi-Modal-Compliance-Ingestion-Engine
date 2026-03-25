@@ -1,0 +1,65 @@
+FINANCIAL PROMOTIONS AND INVESTMENT ADVERTISING STANDARDS
+==========================================================
+
+These rules govern financial product promotions, investment advice, and risk disclosures
+in digital content to protect consumers from misleading financial claims.
+
+RULE-FIN-PROMO-001: Risk Warning Requirement
+All financial product promotions must include clear, prominent risk warnings that are proportionate to the level of risk associated with the product being promoted.
+Severity: critical
+Category: financial
+
+RULE-FIN-PROMO-002: Past Performance Disclaimer
+Content that references past performance must include a clear disclaimer that past performance is not indicative of future results and is not a reliable indicator of future performance.
+Severity: critical
+Category: financial
+
+RULE-FIN-PROMO-003: Investment Advice Disclosure
+Content that provides specific investment recommendations must clearly disclose whether the creator is a licensed financial advisor and include appropriate disclaimers if not licensed.
+Severity: critical
+Category: financial
+
+RULE-FIN-PROMO-004: Conflicted Remuneration Disclosure
+When content promotes financial products and the creator receives compensation, referral fees, or other benefits, this must be clearly disclosed before any recommendation is made.
+Severity: critical
+Category: financial
+
+RULE-FIN-PROMO-005: Guaranteed Returns Prohibition
+Financial promotions cannot guarantee or promise specific returns unless the product genuinely offers guaranteed returns, and even then, terms and conditions must be clearly stated.
+Severity: critical
+Category: financial
+
+RULE-FIN-PROMO-006: Balanced Information Requirement
+Financial promotions must present a fair and balanced view, including both potential benefits and risks, without emphasizing potential gains while downplaying potential losses.
+Severity: warning
+Category: financial
+
+RULE-FIN-PROMO-007: Complex Product Warnings
+Promotions for complex financial products (CFDs, options, crypto derivatives) must include specific warnings about the complexity of the product and the risk of losing money rapidly.
+Severity: critical
+Category: financial
+
+RULE-FIN-PROMO-008: Testimonials and Endorsements
+Testimonials about financial products must be genuine, reflect typical experiences, and include appropriate disclaimers that individual results may vary.
+Severity: warning
+Category: financial
+
+RULE-FIN-PROMO-009: Urgency and Scarcity Restrictions
+Financial promotions cannot create false urgency or scarcity (e.g., "limited time offer," "act now") to pressure consumers into hasty investment decisions.
+Severity: warning
+Category: financial
+
+RULE-FIN-PROMO-010: Regulatory Status Disclosure
+Content providing financial information must disclose the regulatory status of the entity or individual making the promotion, including relevant license numbers where applicable.
+Severity: critical
+Category: financial
+
+RULE-FIN-PROMO-011: Crypto Asset Specific Warnings
+Promotions for cryptocurrency or digital assets must include specific warnings about volatility, regulatory uncertainty, and the risk of total loss.
+Severity: critical
+Category: financial
+
+RULE-FIN-PROMO-012: No Unsubstantiated Claims
+Financial promotions cannot make claims about potential returns, success rates, or benefits without clear, verifiable evidence and appropriate qualifying language.
+Severity: critical
+Category: financial

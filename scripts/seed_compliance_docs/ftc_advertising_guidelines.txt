@@ -1,0 +1,64 @@
+FTC ADVERTISING GUIDELINES - COMPLIANCE RULES
+=============================================
+
+These rules govern advertising disclosures, endorsements, and testimonials in digital content.
+
+RULE-FTC-ADV-001: Clear and Conspicuous Disclosure
+Any material connection between an advertiser and an endorser must be clearly and conspicuously disclosed. The disclosure must be placed where consumers are likely to see it and in language that is easy to understand.
+Severity: critical
+Category: advertising
+
+RULE-FTC-ADV-002: Sponsored Content Disclosure
+Content that is sponsored, paid for, or otherwise compensated must include a clear disclosure such as "Sponsored," "Paid Promotion," or "#Ad" at the beginning of the content, not buried at the end.
+Severity: critical
+Category: advertising
+
+RULE-FTC-ADV-003: Affiliate Link Disclosure
+When content contains affiliate links or the creator receives compensation for purchases, this relationship must be disclosed before the first affiliate link is presented.
+Severity: critical
+Category: advertising
+
+RULE-FTC-ADV-004: Honest Endorsements
+Endorsements must reflect the honest opinions, findings, beliefs, or experience of the endorser. Endorsers cannot make claims they cannot substantiate.
+Severity: critical
+Category: advertising
+
+RULE-FTC-ADV-005: Typical Results Disclosure
+If an endorsement makes claims about typical results, the advertiser must disclose what results consumers can generally expect, or clearly state that results are not typical.
+Severity: warning
+Category: advertising
+
+RULE-FTC-ADV-006: Product Performance Claims
+Any claims about product performance, effectiveness, or benefits must be substantiated by competent and reliable scientific evidence before being made.
+Severity: critical
+Category: advertising
+
+RULE-FTC-ADV-007: Free Product Disclosure
+When a product is provided free to a reviewer or endorser, this must be disclosed if the review could influence purchasing decisions.
+Severity: warning
+Category: advertising
+
+RULE-FTC-ADV-008: Business Relationship Disclosure
+Any employment, family, or personal relationship between the advertiser and endorser must be disclosed if it could affect the credibility of the endorsement.
+Severity: warning
+Category: advertising
+
+RULE-FTC-ADV-009: Social Media Disclosure
+In social media posts, disclosures must be placed within the post itself, not in comments, profile pages, or linked content. Use platform-appropriate tags like #ad or #sponsored.
+Severity: critical
+Category: advertising
+
+RULE-FTC-ADV-010: Video Disclosure Timing
+In video content, sponsorship disclosures must appear at the beginning of the video and again at the point where sponsored content is discussed, not just in the description.
+Severity: critical
+Category: advertising
+
+RULE-FTC-ADV-011: Children's Content Restrictions
+Advertising content directed at children under 13 must comply with COPPA restrictions and cannot collect personal information without verifiable parental consent.
+Severity: critical
+Category: advertising
+
+RULE-FTC-ADV-012: Deceptive Practices Prohibition
+Advertising cannot contain deceptive or misleading statements, omit material information, or create false impressions about products, services, or business practices.
+Severity: critical
+Category: advertising

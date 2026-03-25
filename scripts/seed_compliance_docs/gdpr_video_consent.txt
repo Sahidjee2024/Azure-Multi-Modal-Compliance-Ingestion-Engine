@@ -1,0 +1,65 @@
+GDPR VIDEO CONSENT AND DATA PROTECTION RULES
+=============================================
+
+These rules govern consent, data subject rights, and privacy considerations for video content
+that records individuals or processes personal data within the European Union/EEA.
+
+RULE-GDPR-CONSENT-001: Informed Consent for Recording
+Individuals who are clearly identifiable in video content must provide informed consent before being recorded, unless there is a legitimate legal basis that overrides this requirement.
+Severity: critical
+Category: privacy
+
+RULE-GDPR-CONSENT-002: Consent Documentation
+Consent for video recording must be documented, specific, informed, and unambiguous. Pre-ticked boxes or implied consent are not valid under GDPR.
+Severity: critical
+Category: privacy
+
+RULE-GDPR-CONSENT-003: Right to Withdraw Consent
+Individuals must be informed of their right to withdraw consent at any time, and there must be a clear mechanism for requesting removal of their likeness from video content.
+Severity: warning
+Category: privacy
+
+RULE-GDPR-CONSENT-004: Purpose Limitation
+Video content that records individuals must clearly state the purpose of the recording and cannot be used for incompatible purposes without additional consent.
+Severity: warning
+Category: privacy
+
+RULE-GDPR-CONSENT-005: Data Minimization
+Video recordings should only capture individuals and personal data that is necessary for the stated purpose. Excessive or irrelevant personal data collection must be avoided.
+Severity: warning
+Category: privacy
+
+RULE-GDPR-CONSENT-006: Privacy Notice Requirement
+Individuals recorded in video content must be provided with a privacy notice explaining how their data will be used, stored, and shared, including contact information for the data controller.
+Severity: critical
+Category: privacy
+
+RULE-GDPR-CONSENT-007: Children's Consent Requirements
+For individuals under 16 (or lower age per member state, minimum 13), parental or guardian consent is required for video recording and publication.
+Severity: critical
+Category: privacy
+
+RULE-GDPR-CONSENT-008: Data Subject Access Rights
+Individuals appearing in video content have the right to access their personal data, request corrections, and in some cases request erasure or restriction of processing.
+Severity: warning
+Category: privacy
+
+RULE-GDPR-CONSENT-009: Retention Limitation
+Video content containing personal data must not be retained longer than necessary for the stated purpose. A clear retention schedule must be established and followed.
+Severity: warning
+Category: privacy
+
+RULE-GDPR-CONSENT-010: Security Measures
+Appropriate technical and organizational measures must be implemented to protect video content containing personal data from unauthorized access, alteration, or disclosure.
+Severity: critical
+Category: privacy
+
+RULE-GDPR-CONSENT-011: Cross-Border Transfer Restrictions
+Video content containing EU personal data cannot be transferred to countries without adequate data protection unless appropriate safeguards (SCCs, BCRs) are in place.
+Severity: critical
+Category: privacy
+
+RULE-GDPR-CONSENT-012: Public Space Recording Notice
+When recording in public spaces where individuals may be incidentally captured, clear signage must be posted informing people of the recording activity.
+Severity: warning
+Category: privacy
